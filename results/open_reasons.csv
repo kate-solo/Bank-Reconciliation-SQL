@@ -1,0 +1,7 @@
+open_reason,bank_lines,share_of_open
+several equal candidates,587,0.3731722822631914
+nothing in the ledger fits,357,0.22695486331849968
+"reference known, amount or date differs",298,0.189446916719644
+"bank fee or interest, book it",185,0.11760966306420852
+possible duplicate payment,143,0.09090909090909091
+reference belongs to another account,3,0.0019071837253655435

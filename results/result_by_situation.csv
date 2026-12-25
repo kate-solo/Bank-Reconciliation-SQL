@@ -1,0 +1,17 @@
+situation,bank_lines,matched_right,matched_wrong,left_open_had_answer,left_open_right
+none,6617,6617,0,0,0
+date shift,2908,2908,0,0,0
+no reference,1828,1813,0,15,0
+fee,745,641,0,104,0
+split payment,713,569,0,144,0
+misspelled,703,690,0,13,0
+"weekly, no reference",590,16,0,574,0
+exchange rate,571,571,0,0,0
+reversed,398,398,0,0,0
+batch payment,295,294,0,1,0
+missing in ledger,288,0,0,0,288
+paid by another company,227,122,0,105,0
+old reference quoted,222,31,0,191,0
+duplicate,139,139,0,0,0
+"duplicate, second copy",138,0,0,0,138
+paid again after reversal,110,110,0,0,0

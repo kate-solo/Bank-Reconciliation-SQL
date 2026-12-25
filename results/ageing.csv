@@ -1,0 +1,12 @@
+side,open_reason,items,days_0_30,days_31_60,days_61_90,days_over_90,amount_eur
+bank,several equal candidates,587,55,46,48,438,105837.15482344777
+bank,nothing in the ledger fits,357,28,24,30,275,406183.2656150695
+bank,"reference known, amount or date differs",298,21,30,28,219,428219.8858988866
+bank,"bank fee or interest, book it",185,14,16,17,138,7372.799966548927
+bank,possible duplicate payment,143,14,16,12,101,253885.8420572426
+bank,reference belongs to another account,3,0,0,1,2,6557.439578827934
+ledger,no payment found,720,41,62,59,558,1115240.5334040825
+ledger,"several equal payments, needs a choice",624,58,49,48,469,111827.15482344775
+ledger,"reference seen on the bank, amount or date differs",119,7,13,10,89,178157.1354579514
+ledger,"payment bounced, still unpaid",89,7,4,8,70,151412.33016572503
+ledger,"recent, probably on its way",70,70,0,0,0,88583.23283561306
