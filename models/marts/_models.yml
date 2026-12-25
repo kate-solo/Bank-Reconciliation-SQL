@@ -1,0 +1,14 @@
+version: 2
+models:
+  - name: stg_bank_lines
+    columns: [{name: line_id, data_tests: [unique, not_null]}, {name: amount, data_tests: [not_null]}]
+  - name: stg_ledger_entries
+    columns: [{name: entry_id, data_tests: [unique, not_null]}, {name: reference, data_tests: [unique]}]
+  - name: fct_matches
+    columns:
+      - {name: line_id, data_tests: [not_null, {relationships: {arguments: {to: ref('stg_bank_lines'), field: line_id}}}]}
+      - {name: entry_id, data_tests: [{relationships: {arguments: {to: ref('stg_ledger_entries'), field: entry_id}}}]}
+  - name: fct_bank_lines
+    columns: [{name: line_id, data_tests: [unique]}]
+  - name: fct_ledger_entries
+    columns: [{name: entry_id, data_tests: [unique]}]

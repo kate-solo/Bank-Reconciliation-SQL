@@ -1,0 +1,15 @@
+name: bank_reconciliation
+version: "1.0.0"
+config-version: 2
+profile: bank_reconciliation
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+vars:
+  statement_end: "2025-12-31"
+  max_days: 10            # days between ledger and bank when the text is all we have
+  max_days_reference: 30  # days when the invoice reference is correct
+  fx_tolerance: 0.01      # accepted gap between the bank's rate and the reference rate
+models:
+  bank_reconciliation:
+    +materialized: table

@@ -1,0 +1,10 @@
+.venv/
+data/
+target/
+logs/
+dbt_packages/
+dbt_internal_packages/
+__pycache__/
+.DS_Store
+.user.yml
+INTERVIEW.md
