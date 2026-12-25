@@ -15,7 +15,7 @@ select
     count(*) filter (where days_open between 31 and 60) as days_31_60,
     count(*) filter (where days_open between 61 and 90) as days_61_90,
     count(*) filter (where days_open > 90) as days_over_90,
-    sum(abs(o.amount) * r.eur_per_unit) as amount_eur
+    round(sum(abs(o.amount) * r.eur_per_unit)) as amount_eur
 from open_items as o
 inner join {{ source('raw', 'exchange_rates') }} as r on r.currency = o.account and r.rate_date = date '{{ var("statement_end") }}'
 group by o.side, o.open_reason
